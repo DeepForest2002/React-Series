@@ -25,7 +25,7 @@ export default function App() {
 
 ```
 
-===this code is not correct. How this code runs? The app function is called = Create a state variable called users = we run the fetch api function but it is an async function that is why it does not run at first place = the code flow went to the return section and it wants to return the user data but the user data is not present at the first place that is why it can't return any data but when to fetchapi function returns some data the app function re-renders and it re-renders whenever the fetchapi function is returning something that means many time
+===this code is not correct. How this code runs? The app function is called = Create a state variable called users = we run the fetch api function but it is an async function that is why it does not run at first place = the code flow went to the return section and it wants to return the user data but the user data is not present at the first place that is why it can't return any data but when the fetchapi function returns some data the app function re-renders and it re-renders whenever the fetchapi function is returning something that means many time
 
 ### The solution ?
 
