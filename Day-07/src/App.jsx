@@ -1,8 +1,9 @@
 import { useMemo, useState } from "react";
-import Sum from "./Sum";
+import Sum from "./Components/Sum";
+import Post from "./Components/Post";
 function App() {
   const [count, setCount] = useState(0);
-  const [number, setNumber] = useState(100000);
+  const [number, setNumber] = useState(1000);
 
   const prime = useMemo(() => {
     let total = 0;
@@ -19,15 +20,21 @@ function App() {
     return total;
   }, [number]);
   console.log("App function is called");
-
+  const value = useMemo(() => {
+    return {
+      name: "Sayan",
+      age: 24,
+    };
+  }, []);
   return (
     <>
       <h1>Current Count Value is: {count}</h1>
       <button onClick={() => setCount(count + 1)}>Incremet Count</button>
       <h1>Prime Number Count: {prime}</h1>
-      {/* <Sum num={number} />
+      <Sum num={number} />
       <h1>The current number is: {number}</h1>
-      <button onClick={() => setNumber(number + 100)}>Increment Number</button> */}
+      <button onClick={() => setNumber(number + 100)}>Increment Number</button>
+      <Post value={value} />
     </>
   );
 }
