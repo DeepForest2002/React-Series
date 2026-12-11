@@ -20,3 +20,5 @@ const element2 = (
     <h2>This is react</h2>
   </div>
 );
+
+console.log(element2);
